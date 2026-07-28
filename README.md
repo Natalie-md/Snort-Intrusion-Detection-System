@@ -36,6 +36,10 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 - 📄 `Snort-Installation-Guide.pdf`
 - 📄 `Snort-Project-Presentation.pdf`
 
+## Disclaimer
+
+This project was completed in a controlled virtual lab environment for educational purposes. All testing was performed on authorized systems.
+
 ## Author
 
 **Natalie Diaz**  
