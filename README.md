@@ -1,12 +1,18 @@
+![Snort Banner](screenshots/snort-version.png)
+
 # Snort Intrusion Detection System (IDS)
 
-## Overview
-
-This project demonstrates the implementation and testing of **Snort 3**, an open-source Intrusion Detection System (IDS), on Kali Linux. The project involved installing and configuring Snort, creating a custom ICMP detection rule, validating the configuration, generating network traffic, and testing network reconnaissance using Nmap.
+A hands-on cybersecurity project demonstrating the installation, configuration, and testing of **Snort 3** on **Kali Linux** using custom detection rules, network traffic analysis, and reconnaissance testing.
 
 ---
 
-## Objectives
+## 🎯 Overview
+
+This project demonstrates the implementation and testing of **Snort 3**, an open-source Intrusion Detection System (IDS), on Kali Linux. The project involved installing and configuring Snort, creating a custom ICMP detection rule, validating the configuration, generating network traffic, and testing reconnaissance activity using Nmap.
+
+---
+
+## 🎯 Objectives
 
 - Install and configure Snort 3 on Kali Linux
 - Create a custom ICMP detection rule
@@ -17,7 +23,7 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ---
 
-## Skills Demonstrated
+## 💡 Skills Demonstrated
 
 - Intrusion Detection Systems (IDS)
 - Network Security
@@ -30,7 +36,7 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Kali Linux
 - Snort 3
@@ -39,7 +45,7 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ---
 
-## Project Workflow
+## 🔄 Project Workflow
 
 1. Install Snort 3
 2. Configure `snort.lua`
@@ -51,9 +57,11 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ---
 
-## Project Screenshots
+## 📸 Project Screenshots
 
 ### Snort Installation Verification
+
+Confirms that Snort 3 was successfully installed and is operational.
 
 ![Snort Version](screenshots/snort-version.png)
 
@@ -61,11 +69,15 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ### Snort Configuration
 
+Shows the primary `snort.lua` configuration file used for the project.
+
 ![Snort Configuration](screenshots/snort-configuration.png)
 
 ---
 
 ### Custom ICMP Detection Rule
+
+Displays the custom Snort rule created to detect ICMP echo requests.
 
 ![Custom Rule](screenshots/custom-icmp-rule.png)
 
@@ -73,11 +85,15 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ### Configuration Validation
 
+Validates that the Snort configuration loaded successfully without errors or warnings.
+
 ![Configuration Validation](screenshots/configuration-validation.png)
 
 ---
 
 ### ICMP Ping Test
+
+Generates ICMP traffic to verify that Snort detects network activity as expected.
 
 ![ICMP Ping Test](screenshots/icmp-ping-test.png)
 
@@ -85,25 +101,37 @@ This project demonstrates the implementation and testing of **Snort 3**, an open
 
 ### Nmap Reconnaissance Test
 
+Demonstrates reconnaissance activity using Nmap to validate monitoring capabilities.
+
 ![Nmap Reconnaissance](screenshots/nmap-reconnaissance.png)
 
 ---
 
-## Repository Contents
+## 📂 Repository Contents
 
-- 📄 **Snort-Installation-Guide.pdf** – Detailed installation, configuration, and testing guide.
-- 📄 **Snort-Project-Presentation.pdf** – Project presentation summarizing the implementation and results.
-- 📁 **screenshots/** – Images documenting each stage of the project.
+- 📄 **Snort-Installation-Guide.pdf** – Step-by-step guide covering the installation, configuration, and testing of Snort.
+- 📄 **Snort-Project-Presentation.pdf** – Presentation summarizing the project's objectives, implementation, and results.
+- 📁 **screenshots/** – Screenshots documenting each stage of the project.
 
 ---
 
-## Disclaimer
+## 📈 Key Takeaways
+
+- Successfully installed and configured Snort 3 on Kali Linux.
+- Developed and tested a custom ICMP detection rule.
+- Validated Snort's configuration and monitored network traffic.
+- Demonstrated basic reconnaissance testing using Nmap.
+- Strengthened practical Linux, networking, and cybersecurity skills.
+
+---
+
+## ⚠️ Disclaimer
 
 This project was completed in a controlled virtual lab environment for educational purposes. All testing was performed on authorized systems.
 
 ---
 
-## Author
+## 👩‍💻 Author
 
 **Natalie Diaz**
 
