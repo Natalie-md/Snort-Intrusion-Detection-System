@@ -1,6 +1,4 @@
-![Snort Banner](screenshots/snort-version.png)
-
-# Snort Intrusion Detection System (IDS)
+# Snort Intrusion Detection System
 
 A hands-on cybersecurity project demonstrating the installation, configuration, and testing of **Snort 3** on **Kali Linux** using custom detection rules, network traffic analysis, and reconnaissance testing.
 
@@ -85,7 +83,7 @@ Displays the custom Snort rule created to detect ICMP echo requests.
 
 ### Configuration Validation
 
-Validates that the Snort configuration loaded successfully without errors or warnings.
+Confirms that the Snort configuration loaded successfully without errors or warnings.
 
 ![Configuration Validation](screenshots/configuration-validation.png)
 
@@ -93,17 +91,17 @@ Validates that the Snort configuration loaded successfully without errors or war
 
 ### ICMP Ping Test
 
-Generates ICMP traffic to verify that Snort detects network activity as expected.
+Generates ICMP echo requests using the `ping` command to verify that the custom Snort rule detects network traffic as expected.
 
 ![ICMP Ping Test](screenshots/icmp-ping-test.png)
 
 ---
 
-### Nmap Reconnaissance Test
+### Nmap Scan
 
-Demonstrates reconnaissance activity using Nmap to validate monitoring capabilities.
+Demonstrates the use of Nmap to generate network reconnaissance traffic for testing Snort's monitoring capabilities.
 
-![Nmap Reconnaissance](screenshots/nmap-reconnaissance.png)
+![Nmap Scan](screenshots/nmap-reconnaissance.png)
 
 ---
 
@@ -121,7 +119,7 @@ Demonstrates reconnaissance activity using Nmap to validate monitoring capabilit
 - Developed and tested a custom ICMP detection rule.
 - Validated Snort's configuration and monitored network traffic.
 - Demonstrated basic reconnaissance testing using Nmap.
-- Strengthened practical Linux, networking, and cybersecurity skills.
+- Applied Linux command-line skills in a practical cybersecurity environment.
 
 ---
 
